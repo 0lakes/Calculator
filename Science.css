@@ -1,0 +1,287 @@
+/* .calculator {
+    width: 400px;
+    margin: 50px auto;
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.display {
+    width: 100%;
+    height: 40px;
+    font-size: 24px;
+    text-align: right;
+    padding: 10px;
+    border: none;
+    border-radius: 10px;
+    background-color: #f0f0f0;
+}
+
+.tabs {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+
+.tab-button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 10px 10px 0 0;
+    background-color: #f0f0f0;
+    cursor: pointer;
+}
+
+.tab-button.active {
+    background-color: #fff;
+    border-bottom: 1px solid #fff;
+}
+
+.tab-content {
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 0 10px 10px 10px;
+}
+
+.tab-pane {
+    display: none;
+}
+
+.tab-pane.active {
+    display: block;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 10px;
+}
+
+button {
+    height: 40px;
+    font-size: 14px;
+    border: none;
+    border-radius: 10px;
+    background-color: #f0f0f0;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #ccc;
+}
+
+.operator {
+    background-color: #4CAF50;
+    color: #fff;
+}
+
+.operator:hover {
+    background-color: #3e8e41;
+}
+
+.scientific {
+    background-color: #03A9F4;
+    color: #fff;
+}
+
+.scientific:hover {
+    background-color: #039BE5;
+}
+
+.trigonometry {
+    background-color: #FF9800;
+    color: #fff;
+}
+
+.trigonometry:hover {
+    background-color: #FFC107;
+}
+
+.statistics {
+    background-color: #9C27B0;
+    color: #fff;
+}
+
+.statistics:hover {
+    background-color: #AB47BC;
+} */
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #1e1e2f, #2c2c54);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Calculator container */
+.calculator {
+    background: #1f1f2e;
+    padding: 20px;
+    border-radius: 20px;
+    width: 320px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+/* Display */
+.display {
+    width: 100%;
+    height: 60px;
+    border: none;
+    outline: none;
+    border-radius: 12px;
+    padding: 10px;
+    font-size: 1.5rem;
+    text-align: right;
+    background: #111;
+    color: #00ffcc;
+    margin-bottom: 15px;
+}
+
+/* Tabs */
+.tabs {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+}
+
+.tab-button {
+    flex: 1;
+    padding: 8px;
+    margin: 2px;
+    border: none;
+    border-radius: 8px;
+    background: #2c2c54;
+    color: white;
+    cursor: pointer;
+    font-size: 0.8rem;
+    transition: 0.3s;
+}
+
+.tab-button:hover {
+    background: #40407a;
+}
+
+.tab-button.active {
+    background: #00a8ff;
+    color: #fff;
+}
+
+/* Buttons grid */
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+/* General button */
+button {
+    padding: 15px;
+    border: none;
+    border-radius: 12px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+/* Hover effect */
+button:hover {
+    transform: scale(1.05);
+    opacity: 0.9;
+}
+
+/* Number buttons */
+button:not(.operator):not(.scientific):not(.trigonometry):not(.statistics) {
+    background: #3a3a5a;
+    color: white;
+}
+
+/* Operators */
+.operator {
+    background: #ff9f43;
+    color: white;
+}
+
+/* Scientific */
+.scientific {
+    background: #00a8ff;
+    color: white;
+}
+
+/* Trigonometry */
+.trigonometry {
+    background: #9c88ff;
+    color: white;
+}
+
+/* Statistics */
+.statistics {
+    background: #4cd137;
+    color: white;
+}
+
+/* Active click */
+button:active {
+    transform: scale(0.95);
+}
+
+/* Hide inactive tabs */
+.tab-pane {
+    display: none;
+}
+
+.tab-pane.active {
+    display: block;
+}
+
+/* Better layout for Scientific & Trigonometry */
+#scientific .buttons,
+#trigonometry .buttons {
+    grid-template-columns: repeat(3, 1fr);
+}
+
+/* Better layout for Statistics */
+#statistics .buttons {
+    grid-template-columns: repeat(2, 1fr);
+}
+
+/* Make buttons slightly smaller in these tabs */
+#scientific button,
+#trigonometry button,
+#statistics button {
+    padding: 12px;
+    font-size: 0.85rem;
+}
+
+button {
+    word-wrap: break-word;
+}
+
+/* .title {
+    text-align: center;
+    color: #00ffcc;
+    margin-bottom: 10px;
+    font-size: 1.2rem;
+    letter-spacing: 2px;
+    font-weight: bold;
+} */
+
+.title {
+    text-align: center;
+    color: #aaa;
+    margin-bottom: 8px;
+    font-size: 0.9rem;
+    font-weight: bold;
+    background: #111;
+    padding: 5px;
+    border-radius: 5px;
+    letter-spacing: 1px;
+}

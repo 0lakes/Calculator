@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced Scientific Calculator</title>
+    <link rel="stylesheet" href="Science.css">
+    <!-- <script src="Science.js"></script> -->
+</head>
+<body>
+    <div class="calculator">
+        <h2 class="title">LAKES CALCULATOR</h2>
+        <input type="text" class="display" id="display" disabled>
+        <div class="tabs">
+            <button class="tab-button active" onclick="openTab('basic')">Basic</button>
+            <button class="tab-button" onclick="openTab('scientific')">Scientific</button>
+            <button class="tab-button" onclick="openTab('trigonometry')">Trigonometry</button>
+            <button class="tab-button" onclick="openTab('statistics')">Statistics</button>
+        </div>
+        <div class="tab-content">
+            <div class="tab-pane active" id="basic">
+                <div class="buttons">
+                    <button class="operator" onclick="clearDisplay()">C</button>
+                    <button class="operator" onclick="deleteChar()">DEL</button>
+                    <button class="operator" onclick="calculate('%')">%</button>
+                    <button class="operator" onclick="calculate('/')">/</button>
+                    <button onclick="append('7')">7</button>
+                    <button onclick="append('8')">8</button>
+                    <button onclick="append('9')">9</button>
+                    <button class="operator" onclick="calculate('*')">*</button>
+                    <button onclick="append('4')">4</button>
+                    <button onclick="append('5')">5</button>
+                    <button onclick="append('6')">6</button>
+                    <button class="operator" onclick="calculate('-')">-</button>
+                    <button onclick="append('1')">1</button>
+                    <button onclick="append('2')">2</button>
+                    <button onclick="append('3')">3</button>
+                    <button class="operator" onclick="calculate('+')">+</button>
+                    <button onclick="append('0')">0</button>
+                    <button onclick="append('.')">.</button>
+                    <button onclick="append(',')">,</button>
+                    <button class="operator" onclick="calculate('=')">=</button>
+                </div>
+            </div>
+            <div class="tab-pane" id="scientific">
+                <div class="buttons">
+                    <button class="scientific" onclick="calculate('sin')">sin</button>
+                    <button class="scientific" onclick="calculate('cos')">cos</button>
+                    <button class="scientific" onclick="calculate('tan')">tan</button>
+                    <button class="scientific" onclick="calculate('log')">log</button>
+                    <button class="scientific" onclick="calculate('ln')">ln</button>
+                    <button class="scientific" onclick="calculate('sqrt')">√</button>
+                    <button class="scientific" onclick="calculate('pow2')">x^2</button>
+                    <button class="scientific" onclick="calculate('pow3')">x^3</button>
+                    <button class="scientific" onclick="calculate('1/x')">1/x</button>
+                    <button class="scientific" onclick="calculate('exp')">e^x</button>
+                    <button class="scientific" onclick="calculate('10^x')">10^x</button>
+                    <button class="scientific" onclick="calculate('!')">x!</button>
+                    <button class="scientific" onclick="calculate('abs')">|x|</button>
+                    <button class="scientific" onclick="append(Math.PI)">π</button>
+                    <button class="scientific" onclick="append(Math.E)">e</button>
+                </div>
+            </div>
+            <div class="tab-pane" id="trigonometry">
+                <div class="buttons">
+                    <button class="trigonometry" onclick="calculate('asin')">sin^-1</button>
+                    <button class="trigonometry" onclick="calculate('acos')">cos^-1</button>
+                    <button class="trigonometry" onclick="calculate('atan')">tan^-1</button>
+                    <button class="trigonometry" onclick="calculate('sinh')">sinh</button>
+                    <button class="trigonometry" onclick="calculate('cosh')">cosh</button>
+                    <button class="trigonometry" onclick="calculate('tanh')">tanh</button>
+                    <button class="trigonometry" onclick="calculate('asinh')">sinh^-1</button>
+                    <button class="trigonometry" onclick="calculate('acosh')">cosh^-1</button>
+                    <button class="trigonometry" onclick="calculate('atanh')">tanh^-1</button>
+                    <button class="trigonometry" onclick="toDegrees()">deg</button>
+                    <button class="trigonometry" onclick="toRadians()">rad</button>
+                    <button class="trigonometry" onclick="toGradians()">grad</button>
+                </div>
+            </div>
+            <div class="tab-pane" id="statistics">
+                <div class="buttons">
+                    <button class="statistics" onclick="calculate('mean')">mean</button>
+                    <button class="statistics" onclick="calculate('median')">median</button>
+                    <button class="statistics" onclick="calculate('mode')">mode</button>
+                    <button class="statistics" onclick="calculate('stdDev')">std dev</button>
+                    <button class="statistics" onclick="calculate('variance')">variance</button>
+                    <button class="statistics" onclick="calculate('range')">range</button>
+                    <button class="statistics" onclick="calculate('min')">min</button>
+                    <button class="statistics" onclick="calculate('max')">max</button>
+                    <button class="statistics" onclick="calculate('count')">count</button>
+                    <button class="statistics" onclick="calculate('sum')">sum</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="Science.js"></script>
+</body>
+</html>
